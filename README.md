@@ -6,7 +6,7 @@ Name: PRØTØTYPE
 Model No.: 001
 Status: Active
 Core Stability: 5%
-Logic Integrity: Calibrasting
+Logic Integrity: Calibrating
 Main Objective: Establish the foundation of consciousness through learning..
 -----------------------------------------------------------------------------------------------------------
 #System Data
